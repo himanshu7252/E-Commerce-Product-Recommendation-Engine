@@ -1,0 +1,91 @@
+========================================================================
+   E-COMMERCE PRODUCT RECOMMENDATION ENGINE — REPORT
+========================================================================
+   Generated: 2026-06-05 13:23:19
+   Engine Version: 1.0.0
+========================================================================
+
+┌──────────────────────────────────────────────────────────────────────┐
+│  USER PROFILE                                                        │
+├──────────────────────────────────────────────────────────────────────┤
+│  ID:       U001                                                       │
+│  Name:     Aarav Sharma                                               │
+│  Purchases: 4                                                         │
+│  Searches:  4                                                         │
+│  Cart:      2                                                         │
+│  Ratings:   4                                                         │
+└──────────────────────────────────────────────────────────────────────┘
+
+  📦 Purchase History: P001, P003, P011, P012
+  🔍 Search History:   laptop, headphones, python book, mouse
+  🛒 Cart Items:       P005, P013
+
+────────────────────────────────────────────────────────────────────────
+  🎯 PERSONALIZED RECOMMENDATIONS (Top-N)
+────────────────────────────────────────────────────────────────────────
+  Rank  Product                            Score     Category       
+  ───── ─────────────────────────────────  ────────  ─────────────  
+  1     Web Development Guide              0.3065    Books          
+  2     Self-Help Motivation Book          0.2660    Books          
+  3     Women's Running Shoes              0.2633    Clothing       
+  4     LED Desk Lamp                      0.2433    Home & Kitchen 
+  5     Smartphone 128GB                   0.2284    Electronics    
+
+  Score Breakdown (first recommendation):
+    Content:       0.2727  (weight: 0.35)
+    Collaborative: 0.0000  (weight: 0.25)
+    Rating:        0.8800  (weight: 0.2)
+    Search:        0.2500  (weight: 0.1)
+    Cart:          0.1000  (weight: 0.1)
+
+────────────────────────────────────────────────────────────────────────
+  📂 CATEGORY-WISE RECOMMENDATIONS
+────────────────────────────────────────────────────────────────────────
+
+  [Electronics]
+    1. Laptop 15.6 inch (Rating: 4.7/5)
+    2. Wireless Bluetooth Headphones (Rating: 4.5/5)
+    3. Smartphone 128GB (Rating: 4.3/5)
+
+  [Clothing]
+    1. Women's Running Shoes (Rating: 4.6/5)
+    2. Winter Jacket Waterproof (Rating: 4.4/5)
+    3. Denim Jeans Slim Fit (Rating: 4.3/5)
+
+  [Books]
+    1. Data Structures & Algorithms (Rating: 4.9/5)
+    2. Python Programming Book (Rating: 4.8/5)
+    3. Machine Learning Handbook (Rating: 4.5/5)
+
+  [Home & Kitchen]
+    1. Coffee Maker Machine (Rating: 4.6/5)
+    2. LED Desk Lamp (Rating: 4.5/5)
+    3. Stainless Steel Water Bottle (Rating: 4.3/5)
+
+  [Sports]
+    1. Cricket Bat English Willow (Rating: 4.7/5)
+    2. Football Official Size (Rating: 4.5/5)
+    3. Yoga Mat Premium (Rating: 4.4/5)
+
+────────────────────────────────────────────────────────────────────────
+  🔗 SIMILAR PRODUCT RECOMMENDATIONS
+────────────────────────────────────────────────────────────────────────
+
+  Products similar to "Wireless Bluetooth Headphones":
+    1. Wireless Mouse (Similarity: 0.2222)
+    2. USB-C Fast Charger (Similarity: 0.1000)
+    3. Smartphone 128GB (Similarity: 0.0909)
+
+────────────────────────────────────────────────────────────────────────
+  📊 DSA CONCEPTS USED IN THIS REPORT
+────────────────────────────────────────────────────────────────────────
+  • HashMap (dict)     → O(1) product/user lookups
+  • Jaccard Similarity → Set intersection/union on tags
+  • Priority Queue     → heapq.nlargest for Top-N extraction
+  • Sorting (TimSort)  → O(N log N) ranking by score
+  • Trie               → Prefix-based product search
+  • Collaborative      → User similarity via co-purchases
+
+========================================================================
+   END OF REPORT
+========================================================================

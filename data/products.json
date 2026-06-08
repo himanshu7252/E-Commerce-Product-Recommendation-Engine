@@ -1,0 +1,202 @@
+[
+    {
+        "id": "P001",
+        "name": "Wireless Bluetooth Headphones",
+        "category": "Electronics",
+        "price": 2499.00,
+        "tags": ["wireless", "bluetooth", "audio", "headphones", "music", "portable"],
+        "avg_rating": 4.5
+    },
+    {
+        "id": "P002",
+        "name": "Smartphone 128GB",
+        "category": "Electronics",
+        "price": 15999.00,
+        "tags": ["smartphone", "mobile", "android", "camera", "5G", "portable"],
+        "avg_rating": 4.3
+    },
+    {
+        "id": "P003",
+        "name": "Laptop 15.6 inch",
+        "category": "Electronics",
+        "price": 45999.00,
+        "tags": ["laptop", "computer", "portable", "programming", "gaming", "work"],
+        "avg_rating": 4.7
+    },
+    {
+        "id": "P004",
+        "name": "USB-C Fast Charger",
+        "category": "Electronics",
+        "price": 799.00,
+        "tags": ["charger", "usb-c", "fast-charging", "portable", "mobile"],
+        "avg_rating": 4.1
+    },
+    {
+        "id": "P005",
+        "name": "Wireless Mouse",
+        "category": "Electronics",
+        "price": 599.00,
+        "tags": ["mouse", "wireless", "computer", "ergonomic", "bluetooth"],
+        "avg_rating": 4.2
+    },
+    {
+        "id": "P006",
+        "name": "Men's Casual T-Shirt",
+        "category": "Clothing",
+        "price": 499.00,
+        "tags": ["tshirt", "casual", "cotton", "men", "summer", "fashion"],
+        "avg_rating": 4.0
+    },
+    {
+        "id": "P007",
+        "name": "Women's Running Shoes",
+        "category": "Clothing",
+        "price": 2999.00,
+        "tags": ["shoes", "running", "women", "sports", "fitness", "comfort"],
+        "avg_rating": 4.6
+    },
+    {
+        "id": "P008",
+        "name": "Denim Jeans Slim Fit",
+        "category": "Clothing",
+        "price": 1299.00,
+        "tags": ["jeans", "denim", "slim-fit", "casual", "fashion", "men"],
+        "avg_rating": 4.3
+    },
+    {
+        "id": "P009",
+        "name": "Winter Jacket Waterproof",
+        "category": "Clothing",
+        "price": 3499.00,
+        "tags": ["jacket", "winter", "waterproof", "outdoor", "warm", "fashion"],
+        "avg_rating": 4.4
+    },
+    {
+        "id": "P010",
+        "name": "Cotton Formal Shirt",
+        "category": "Clothing",
+        "price": 899.00,
+        "tags": ["shirt", "formal", "cotton", "office", "men", "fashion"],
+        "avg_rating": 4.1
+    },
+    {
+        "id": "P011",
+        "name": "Python Programming Book",
+        "category": "Books",
+        "price": 599.00,
+        "tags": ["python", "programming", "coding", "learning", "beginner", "book"],
+        "avg_rating": 4.8
+    },
+    {
+        "id": "P012",
+        "name": "Data Structures & Algorithms",
+        "category": "Books",
+        "price": 699.00,
+        "tags": ["dsa", "algorithms", "coding", "interview", "programming", "book"],
+        "avg_rating": 4.9
+    },
+    {
+        "id": "P013",
+        "name": "Machine Learning Handbook",
+        "category": "Books",
+        "price": 899.00,
+        "tags": ["machine-learning", "ai", "data-science", "programming", "advanced", "book"],
+        "avg_rating": 4.5
+    },
+    {
+        "id": "P014",
+        "name": "Self-Help Motivation Book",
+        "category": "Books",
+        "price": 349.00,
+        "tags": ["self-help", "motivation", "personal-development", "reading", "inspiration", "book"],
+        "avg_rating": 4.2
+    },
+    {
+        "id": "P015",
+        "name": "Web Development Guide",
+        "category": "Books",
+        "price": 749.00,
+        "tags": ["web", "html", "css", "javascript", "programming", "book"],
+        "avg_rating": 4.4
+    },
+    {
+        "id": "P016",
+        "name": "Stainless Steel Water Bottle",
+        "category": "Home & Kitchen",
+        "price": 499.00,
+        "tags": ["bottle", "stainless-steel", "water", "eco-friendly", "kitchen", "portable"],
+        "avg_rating": 4.3
+    },
+    {
+        "id": "P017",
+        "name": "Non-Stick Cooking Pan",
+        "category": "Home & Kitchen",
+        "price": 1199.00,
+        "tags": ["pan", "cooking", "non-stick", "kitchen", "cookware", "home"],
+        "avg_rating": 4.1
+    },
+    {
+        "id": "P018",
+        "name": "LED Desk Lamp",
+        "category": "Home & Kitchen",
+        "price": 899.00,
+        "tags": ["lamp", "led", "desk", "study", "lighting", "home"],
+        "avg_rating": 4.5
+    },
+    {
+        "id": "P019",
+        "name": "Coffee Maker Machine",
+        "category": "Home & Kitchen",
+        "price": 3999.00,
+        "tags": ["coffee", "maker", "machine", "kitchen", "appliance", "home"],
+        "avg_rating": 4.6
+    },
+    {
+        "id": "P020",
+        "name": "Bedsheet Cotton King Size",
+        "category": "Home & Kitchen",
+        "price": 799.00,
+        "tags": ["bedsheet", "cotton", "king-size", "bedroom", "comfort", "home"],
+        "avg_rating": 4.0
+    },
+    {
+        "id": "P021",
+        "name": "Yoga Mat Premium",
+        "category": "Sports",
+        "price": 999.00,
+        "tags": ["yoga", "mat", "fitness", "exercise", "gym", "health"],
+        "avg_rating": 4.4
+    },
+    {
+        "id": "P022",
+        "name": "Cricket Bat English Willow",
+        "category": "Sports",
+        "price": 4999.00,
+        "tags": ["cricket", "bat", "sports", "outdoor", "willow", "game"],
+        "avg_rating": 4.7
+    },
+    {
+        "id": "P023",
+        "name": "Resistance Bands Set",
+        "category": "Sports",
+        "price": 699.00,
+        "tags": ["resistance", "bands", "fitness", "exercise", "gym", "strength"],
+        "avg_rating": 4.3
+    },
+    {
+        "id": "P024",
+        "name": "Football Official Size",
+        "category": "Sports",
+        "price": 1499.00,
+        "tags": ["football", "sports", "outdoor", "game", "team", "fitness"],
+        "avg_rating": 4.5
+    },
+    {
+        "id": "P025",
+        "name": "Skipping Rope Adjustable",
+        "category": "Sports",
+        "price": 299.00,
+        "tags": ["skipping", "rope", "fitness", "exercise", "cardio", "health"],
+        "avg_rating": 4.2
+    }
+]

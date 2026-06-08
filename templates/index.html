@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Recommendation Engine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <!-- ===== SIDEBAR NAVIGATION ===== -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-icon">🛒</span>
+                <div>
+                    <h1>RecoEngine</h1>
+                    <span class="logo-sub">DSA Powered</span>
+                </div>
+            </div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" class="nav-link active" data-section="dashboard" onclick="showSection('dashboard')">
+                <span class="nav-icon">📊</span> Dashboard
+            </a></li>
+            <li><a href="#" class="nav-link" data-section="products" onclick="showSection('products')">
+                <span class="nav-icon">📦</span> Products
+            </a></li>
+            <li><a href="#" class="nav-link" data-section="users" onclick="showSection('users')">
+                <span class="nav-icon">👤</span> Users
+            </a></li>
+            <li><a href="#" class="nav-link" data-section="recommendations" onclick="showSection('recommendations')">
+                <span class="nav-icon">🎯</span> Recommendations
+            </a></li>
+            <li><a href="#" class="nav-link" data-section="similar" onclick="showSection('similar')">
+                <span class="nav-icon">🔗</span> Similar Products
+            </a></li>
+            <li><a href="#" class="nav-link" data-section="search" onclick="showSection('search')">
+                <span class="nav-icon">🔍</span> Trie Search
+            </a></li>
+            <li><a href="#" class="nav-link" data-section="dsa" onclick="showSection('dsa')">
+                <span class="nav-icon">🧠</span> DSA Concepts
+            </a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="engine-badge">
+                <span>⚡</span> Built with Python + DSA
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="main-content">
+
+        <!-- ===== DASHBOARD ===== -->
+        <section id="section-dashboard" class="section active">
+            <div class="section-header">
+                <div>
+                    <h2>Dashboard</h2>
+                    <p class="section-subtitle">E-Commerce Product Recommendation Engine Overview</p>
+                </div>
+            </div>
+
+            <div class="stats-grid" id="stats-grid">
+                <!-- Filled by JS -->
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="card glass-card">
+                    <div class="card-header">
+                        <h3>🔄 Recommendation Pipeline</h3>
+                    </div>
+                    <div class="pipeline">
+                        <div class="pipeline-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <strong>Input</strong>
+                                <span>Products, Users, Ratings</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <strong>HashMap Storage</strong>
+                                <span>O(1) Lookups</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <strong>Score Calculation</strong>
+                                <span>Jaccard + Collab</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <strong>Heap Top-N</strong>
+                                <span>O(N log K)</span>
+                            </div>
+                        </div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <strong>Output</strong>
+                                <span>Ranked Results</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card glass-card">
+                    <div class="card-header">
+                        <h3>📐 Scoring Formula</h3>
+                    </div>
+                    <div class="formula-display">
+                        <div class="formula-main">Score = Σ (weight<sub>i</sub> × signal<sub>i</sub>)</div>
+                        <div class="formula-breakdown">
+                            <div class="formula-item"><span class="weight-badge content">35%</span> Content (Jaccard)</div>
+                            <div class="formula-item"><span class="weight-badge collab">25%</span> Collaborative</div>
+                            <div class="formula-item"><span class="weight-badge rating">20%</span> Rating</div>
+                            <div class="formula-item"><span class="weight-badge search-w">10%</span> Search Match</div>
+                            <div class="formula-item"><span class="weight-badge cart-w">10%</span> Cart Similarity</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRODUCTS ===== -->
+        <section id="section-products" class="section">
+            <div class="section-header">
+                <div>
+                    <h2>Product Catalog</h2>
+                    <p class="section-subtitle">25 products across 5 categories — stored in HashMap for O(1) lookups</p>
+                </div>
+                <div class="filter-bar">
+                    <select id="category-filter" onchange="filterProducts()">
+                        <option value="all">All Categories</option>
+                    </select>
+                </div>
+            </div>
+            <div class="products-grid" id="products-grid">
+                <!-- Filled by JS -->
+            </div>
+        </section>
+
+        <!-- ===== USERS ===== -->
+        <section id="section-users" class="section">
+            <div class="section-header">
+                <div>
+                    <h2>Users</h2>
+                    <p class="section-subtitle">User profiles with purchase history, search queries, cart, and ratings</p>
+                </div>
+            </div>
+            <div class="users-grid" id="users-grid">
+                <!-- Filled by JS -->
+            </div>
+            <div id="user-detail-panel" class="detail-panel hidden">
+                <!-- Filled by JS -->
+            </div>
+        </section>
+
+        <!-- ===== RECOMMENDATIONS ===== -->
+        <section id="section-recommendations" class="section">
+            <div class="section-header">
+                <div>
+                    <h2>Personalized Recommendations</h2>
+                    <p class="section-subtitle">Multi-signal weighted scoring with Priority Queue Top-N extraction</p>
+                </div>
+            </div>
+            <div class="reco-controls">
+                <div class="select-group">
+                    <label>Select User</label>
+                    <select id="reco-user-select">
+                        <!-- Filled by JS -->
+                    </select>
+                </div>
+                <div class="select-group">
+                    <label>Top N</label>
+                    <select id="reco-topn">
+                        <option value="5">Top 5</option>
+                        <option value="10" selected>Top 10</option>
+                        <option value="15">Top 15</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" onclick="getRecommendations()">
+                    🎯 Generate Recommendations
+                </button>
+            </div>
+            <div id="reco-results" class="reco-results">
+                <div class="empty-state">
+                    <span class="empty-icon">🎯</span>
+                    <p>Select a user and click Generate to see personalized recommendations</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SIMILAR PRODUCTS ===== -->
+        <section id="section-similar" class="section">
+            <div class="section-header">
+                <div>
+                    <h2>Similar Products</h2>
+                    <p class="section-subtitle">Jaccard Similarity: J(A,B) = |A ∩ B| / |A ∪ B| on product tags</p>
+                </div>
+            </div>
+            <div class="reco-controls">
+                <div class="select-group">
+                    <label>Select Product</label>
+                    <select id="similar-product-select">
+                        <!-- Filled by JS -->
+                    </select>
+                </div>
+                <button class="btn btn-primary" onclick="getSimilarProducts()">
+                    🔗 Find Similar Products
+                </button>
+            </div>
+            <div id="similar-results" class="similar-results">
+                <div class="empty-state">
+                    <span class="empty-icon">🔗</span>
+                    <p>Select a product to find similar items using Jaccard Similarity</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TRIE SEARCH ===== -->
+        <section id="section-search" class="section">
+            <div class="section-header">
+                <div>
+                    <h2>Trie Search Autocomplete</h2>
+                    <p class="section-subtitle">Prefix tree with O(L) search time — type a prefix to find products</p>
+                </div>
+            </div>
+            <div class="search-container">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" id="search-input" placeholder="Type a prefix... (e.g., wire, lap, cot)"
+                           oninput="debounceSearch()" autocomplete="off">
+                </div>
+                <div class="trie-visual" id="trie-visual">
+                    <div class="trie-info">
+                        <div class="trie-node-display">
+                            <span class="trie-label">Trie Traversal Path:</span>
+                            <div id="trie-path" class="trie-path"></div>
+                        </div>
+                    </div>
+                </div>
+                <div id="search-results" class="search-results">
+                    <div class="empty-state">
+                        <span class="empty-icon">🔍</span>
+                        <p>Start typing to search products using Trie autocomplete</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== DSA CONCEPTS ===== -->
+        <section id="section-dsa" class="section">
+            <div class="section-header">
+                <div>
+                    <h2>DSA Concepts Used</h2>
+                    <p class="section-subtitle">Core data structures and algorithms powering this engine</p>
+                </div>
+            </div>
+            <div id="dsa-grid" class="dsa-grid">
+                <!-- Filled by JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

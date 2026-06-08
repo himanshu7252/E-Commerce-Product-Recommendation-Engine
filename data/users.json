@@ -1,0 +1,67 @@
+[
+    {
+        "id": "U001",
+        "name": "Aarav Sharma",
+        "purchase_history": ["P001", "P003", "P011", "P012"],
+        "search_history": ["laptop", "headphones", "python book", "mouse"],
+        "cart": ["P005", "P013"],
+        "ratings": {
+            "P001": 5,
+            "P003": 4,
+            "P011": 5,
+            "P012": 5
+        }
+    },
+    {
+        "id": "U002",
+        "name": "Priya Patel",
+        "purchase_history": ["P003", "P007", "P012", "P018"],
+        "search_history": ["running shoes", "laptop", "desk lamp", "dsa book"],
+        "cart": ["P011", "P021"],
+        "ratings": {
+            "P003": 5,
+            "P007": 4,
+            "P012": 5,
+            "P018": 4
+        }
+    },
+    {
+        "id": "U003",
+        "name": "Rohan Gupta",
+        "purchase_history": ["P006", "P008", "P022", "P024"],
+        "search_history": ["cricket bat", "jeans", "football", "tshirt"],
+        "cart": ["P009", "P010"],
+        "ratings": {
+            "P006": 4,
+            "P008": 3,
+            "P022": 5,
+            "P024": 4
+        }
+    },
+    {
+        "id": "U004",
+        "name": "Sneha Reddy",
+        "purchase_history": ["P007", "P021", "P013", "P019"],
+        "search_history": ["yoga mat", "coffee maker", "machine learning", "shoes"],
+        "cart": ["P023", "P025"],
+        "ratings": {
+            "P007": 5,
+            "P021": 4,
+            "P013": 4,
+            "P019": 5
+        }
+    },
+    {
+        "id": "U005",
+        "name": "Vikram Singh",
+        "purchase_history": ["P002", "P004", "P016", "P017"],
+        "search_history": ["smartphone", "charger", "water bottle", "cooking pan"],
+        "cart": ["P005", "P018"],
+        "ratings": {
+            "P002": 4,
+            "P004": 3,
+            "P016": 5,
+            "P017": 4
+        }
+    }
+]
